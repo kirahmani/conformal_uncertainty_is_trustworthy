@@ -1,8 +1,8 @@
-# Conformal Uncertainty Under Operational Phase Transitions
+# Conformal Prediction Failures Across Operational Phases
 
 Experiment code for:  
-**"Operational Phase Determines Whether Conformal Uncertainty Is Trustworthy
-in Machine Learning-Based Anomaly Detection for Microservices"**  
+**"Measuring Conformal Prediction Failures Across Operational Phases
+in Microservice Anomaly Detection"**  
 (Scientific Reports)
 
 ## Reproduce

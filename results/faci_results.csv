@@ -1,0 +1,5 @@
+method,marginal_fpr,worst_phase_fpr,violation_ratio,power
+Split conformal,0.052,0.714,14.3x,0.703
+ACI (gamma=0.02),0.054,0.213,4.3x,0.304
+FACI,0.06,0.309,6.2x,0.401
+Mondrian (oracle),0.052,0.105,2.1x,0.703

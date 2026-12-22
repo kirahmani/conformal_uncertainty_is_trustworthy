@@ -1,0 +1,6 @@
+config,steady_pct,marginal_fpr,worst_phase_fpr,violation_ratio
+frequent_cycles,62.5%,0.049,0.369,7.4x
+long_transitions,63.2%,0.055,0.288,5.8x
+shorter_steady,69.0%,0.053,0.458,9.2x
+baseline,78.9%,0.052,0.714,14.3x
+rare_cycles,87.0%,0.049,0.828,16.6x
